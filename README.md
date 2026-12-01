@@ -85,7 +85,7 @@ To run it without your own machine, give the actor a [schedule on Apify](https:/
 
 ## What it costs
 
-The actor charges per ranked product delivered: **$10.00 per 1,000 products plus $0.005 per run** on Apify's free plan, with 10–30% off on paid plans. The top 20 of one store comes to about $0.21; the top 20 of ten stores, about $2.01. A store with no bestseller collection returns nothing and costs nothing beyond the run start. The [actor page](https://apify.com/tidyfeed/shopify-best-sellers) has current prices.
+The actor charges per ranked product delivered: **$5.00 per 1,000 products plus $0.005 per run** on Apify's free plan, with 10–30% off on paid plans. The top 20 of one store comes to about $0.11; the top 20 of ten stores, about $1.01. A store with no bestseller collection returns nothing and costs nothing beyond the run start. The [actor page](https://apify.com/tidyfeed/shopify-best-sellers) has current prices.
 
 ## Honest limits
 
